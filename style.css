@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(201, 128, 194);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 50px;
+    text-align: center;
+}
+
+div{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin:auto;
+    
+}
+#quote{
+    font-style: italic;
+
+}
+#author{
+    margin-left: 340px;
+    font-size: small;
+}
+
+button{
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+
+    padding: 9px;
+}
